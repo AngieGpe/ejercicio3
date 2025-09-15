@@ -1,0 +1,188 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif; 
+  line-height: 1.6;
+  color: #fff; 
+  background: linear-gradient(135deg, #6a0dad, #9b59b6); 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  min-height: 100vh;
+  padding: 20px; 
+}
+
+.author-info {
+  font-size: 14px;
+  text-align: center;
+  margin-top: 16px;
+  margin-bottom: 20px; 
+  color: rgba(255, 255, 255, 0.7); 
+}
+
+.author-info a {
+  text-decoration: none;
+  color: #f0f0f0;
+}
+
+.main-header {
+  width: 100%;
+  max-width: 900px; 
+  padding: 20px 0;
+  display: flex;
+  justify-content: flex-start; 
+  margin-bottom: 40px; 
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  font-size: 1.5em;
+  font-weight: 600;
+  color: #fff;
+}
+
+.logo img {
+  width: 30px; 
+  height: 30px;
+  margin-right: 10px;
+  border-radius: 5px; 
+}
+
+.contact-page-container {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 40px; 
+}
+
+.intro-section {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.intro-section h1 {
+  font-size: 3em; 
+  font-weight: 700;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+.intro-section p {
+  font-size: 1.2em; 
+  color: rgba(255, 255, 255, 0.8);
+  max-width: 600px; 
+}
+
+.form-card {
+  background-color: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px); 
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3); 
+  width: 100%;
+  max-width: 700px; 
+}
+
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr; 
+  gap: 25px; 
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group.full-width {
+  grid-column: 1 / -1; 
+}
+
+.form-group label {
+  font-size: 0.9em;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #fff; 
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 10px; 
+  background-color: rgba(255, 255, 255, 0.9); 
+  color: #333; 
+  font-size: 1em;
+  font-family: 'Poppins', sans-serif;
+  outline: none; 
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: #888; 
+}
+
+.form-group select {
+  -webkit-appearance: none; 
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url('data:image/svg+xml;utf8,<svg fill="%23888888" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 35px; 
+}
+
+.form-group textarea {
+  resize: vertical; 
+  min-height: 100px;
+}
+
+.submit-button {
+  grid-column: 1 / -1; 
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 10px;
+  background-color: #7f00ff; 
+  color: #fff;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 15px; 
+}
+
+.submit-button:hover {
+  background-color: #6a00d2; 
+}
+
+@media (max-width: 768px) {
+  .intro-section h1 {
+    font-size: 2.2em;
+  }
+  .intro-section p {
+    font-size: 1em;
+  }
+  .contact-form {
+    grid-template-columns: 1fr; 
+  }
+  .main-header {
+    justify-content: center; 
+  }
+  .form-card {
+    padding: 30px;
+  }
+}

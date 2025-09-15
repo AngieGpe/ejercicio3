@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/styles.css" />
+    <title>Contact Page</title>
+  </head>
+  <body>
+    <div class="author-info">Coded by <a href="#">Angelica Guadalupe Diaz Atilano</a></div>
+
+    <header class="main-header">
+      <div class="logo">
+        <img src="resources/Logo.svg"alt="Becv Logo" />
+        <span>Becv</span>
+      </div>
+    </header>
+
+    <main class="contact-page-container">
+      <section class="intro-section">
+        <h1>Interested in our business pricing?</h1>
+        <p>Fill out the form to view details and we’ll contact you as soon as possible.</p>
+      </section>
+
+      <div class="form-card">
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Ethan Johnson" />
+          </div>
+
+          <div class="form-group">
+            <label for="company-email">Company Email</label>
+            <input type="email" id="company-email" name="company-email" placeholder="ethan@johnson.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="company-size">Company Size</label>
+            <select id="company-size" name="company-size">
+              <option value="">50-100 employees</option>
+              <option value="1-49">1-49 employees</option>
+              <option value="101-500">101-500 employees</option>
+              <option value="500+">500+ employees</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject" name="subject">
+              <option value="">Building Landing pages</option>
+              <option value="general">General Inquiry</option>
+              <option value="support">Support</option>
+              <option value="billing">Billing</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="50-100 employees (example placeholder)"></textarea>
+          </div>
+
+          <button type="submit" class="submit-button">Contact Sales</button>
+        </form>
+      </div>
+    </main>
+  </body>
+</html>
